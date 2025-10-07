@@ -1,0 +1,15 @@
+Social_NetWork
+    -src/
+        -model/
+            -user.java
+            -post.java
+            -friendship.java
+            -notification.java
+        -data/
+            -socialnetwork.java
+            -filemanager.java
+        -algorithms/
+            -graphsAlgoritm.java
+            -treeAlgorithms.java
+            -recomendationEngine.java
+    -main.java
